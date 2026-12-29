@@ -57,11 +57,21 @@ These changed my early numbers, so they are recorded here:
 
 - The data parser and the model are separate JavaScript projects.
 - The parser serves parsed data from an Express endpoint, cached in memory.
-- The model polls that endpoint every 10 seconds.
+- The model polls that endpoint every n seconds.
 
 ## How to run
 
 TODO: add the install and run commands for the parser and the model.
+(See model/package.json >> scripts, start the encoder/dataset_parser (after installing the ))
+
+1. Load the ml-100k dataset
+2. Start the encoder/dataset_parser
+3. Go to '''model''' directory
+4. run '''npm run startML''' to start the model
+5. run '''npm run stopML''' to stop the model
+6. run '''npm run getRec''' to get recommendations
+
+See model/package.json >> scripts for all scripts
 
 ## Dataset
 
@@ -69,4 +79,4 @@ MovieLens 100K from GroupLens. Download it from the official GroupLens site and 
 
 ## License
 
-TODO: add a LICENSE file and name it here.
+MIT
