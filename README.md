@@ -66,10 +66,10 @@ TODO: add the install and run commands for the parser and the model.
 
 1. Load the ml-100k dataset
 2. Start the encoder/dataset_parser
-3. Go to '''model''' directory
-4. run '''npm run startML''' to start the model
-5. run '''npm run stopML''' to stop the model
-6. run '''npm run getRec''' to get recommendations
+3. Go to `model` directory
+4. run `npm run startML` to start the model
+5. run `npm run stopML` to stop the model
+6. run `npm run getRec` to get recommendations
 
 See model/package.json >> scripts for all scripts
 
